@@ -1,0 +1,17 @@
+# Build outputs
+backend/src/*/bin/
+backend/src/*/obj/
+
+# Database
+backend/src/Inventory.API/*.db
+backend/src/Inventory.API/*.db-shm
+backend/src/Inventory.API/*.db-wal
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Dotnet
+*.user
+.vs/
+.DS_Store
